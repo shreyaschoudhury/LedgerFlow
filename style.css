@@ -1,0 +1,89 @@
+body {
+    background-color: #0f172a;
+    color: white;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.balance-card {
+    background-color: #244984;
+    
+    padding: 20px;
+    border-radius: 15px;
+    margin-bottom: 25px;
+}
+.balance-card h2, .balance-card p {
+    font-size: 48px;
+    font-weight: normal;
+    margin: 10px 0;
+    color: white;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.balance-card .balance-number {
+    
+    font-size: 30px;
+    font-weight:bold;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif
+}
+.balance-card .transaction-status {
+
+    font-size: 15px;
+    font-weight: normal;
+    font-family: Verdana;
+
+
+}
+
+.action-buttons {
+    background-color: #244984;
+    
+    padding: 35px;
+    border-radius: 15px;
+    display: flex;
+    gap: 10px;
+    justify-content: space-evenly;
+    align-items: center;
+    
+}
+.action-buttons button {
+    
+    color: white;
+    background-color:#7494df;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    border: rgb(198, 196, 205);
+    border-style: solid;
+    border-left-width: 2px;
+    border-top-width: 2px;
+    border-right-width: 2px;
+    border-bottom-width: 2px;
+    padding: 10px 20px;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.3s ease, filter 0.3s ease;
+}
+.action-buttons button:hover {
+    transform: translateY(2px);
+    filter: brightness(1.1);
+}
+
+.dashboard{
+    max-width: 900px;
+    margin: 50px auto;
+    padding: 20px;
+}
+
+#account-select {
+    background-color: #0f172a;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 10px;
+    border: 1px solid #7494df;
+    font-size: 20px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    cursor: pointer;
+}
+
+ 
+
+
+

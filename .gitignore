@@ -1,0 +1,11 @@
+.venv/
+.vscode/
+__pycache__/
+*.json
+*.tmp
+*.db
+*.csv
+.env*
+.DS_Store
+LoanRisk_project/
+Practice1_project/
